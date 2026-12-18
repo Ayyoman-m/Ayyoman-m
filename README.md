@@ -10,7 +10,7 @@ Computer Science co-op student at **Conestoga College** (Guelph, ON), focused on
 |---|---|---|
 | [Smart Home Client-Server System](https://github.com/Ayyoman-m/COMP72070-Sec3-Group-10) | Multithreaded C++ server and Qt client talking over a custom TCP/IP protocol with checksum-verified packets | C++, Winsock, Qt 6, CMake |
 | [Flask Image Recognition: Quality, CI & Security](https://github.com/Ayyoman-m/Flask_Image_Recognition) | Took over an open-source Flask/Keras app: upgraded it, added a GitHub Actions pipeline, SonarQube Cloud scanning, and fixed the security findings | Python, Flask, GitHub Actions, SonarQube Cloud |
-| [Movie Ticket Booking: Packaging & Acceptance Testing](https://github.com/Ayyoman-m/A4) | Python app packaged as an installable wheel, with unit tests, BDD acceptance tests and CI | Python, pytest-bdd, GitHub Actions |
+| [Movie Ticket Booking: Packaging & Acceptance Testing](https://github.com/Ayyoman-m/movie-ticket-booking) | Python app packaged as an installable wheel, with unit tests, BDD acceptance tests and CI | Python, pytest-bdd, GitHub Actions |
 | [Smart Warehouse SCADA/HMI](https://github.com/RasikPandit321/CSCN72020-Sec3-Group17) | Real-time warehouse dashboard and C# control backend synced over Socket.IO | C#, React, TypeScript, Node.js |
 | [City Management: Security Service](https://github.com/AzimAtiff-netrunner/ProjV-Group-4-Security-City-Management) | Police/security microservice in a class-wide city system: incident APIs and 9-1-1 call forwarding | C#, ASP.NET Core, React, xUnit |
 | [Insurance Driver Analytics App](https://github.com/Ayyoman-m/Group5F25) | Cross-platform .NET MAUI app and API storing GPS, speed and accelerometer trip data | C#, .NET MAUI, ASP.NET Core, MySQL |
