@@ -19,10 +19,10 @@ Also: **SkyVessel**, a multi-client cloud platform on DigitalOcean (team repo is
 
 ### Tech I work with
 
-**Cloud & DevOps:** Docker, Docker Compose, Caddy, DigitalOcean, GitHub Actions, Azure DevOps, SonarQube Cloud, Linux
-**Languages:** Python, C#, C++, C, SQL, Bash, TypeScript
-**Backend & data:** ASP.NET Core, Flask, PostgreSQL, MySQL, REST APIs
-**Testing:** xUnit, MSTest, pytest, Playwright, JMeter
+- **Cloud & DevOps:** Docker, Docker Compose, Caddy, DigitalOcean, GitHub Actions, Azure DevOps, SonarQube Cloud, Linux
+- **Languages:** Python, C#, C++, C, SQL, Bash, TypeScript
+- **Backend & data:** ASP.NET Core, Flask, PostgreSQL, MySQL, REST APIs
+- **Testing:** xUnit, MSTest, pytest, Playwright, JMeter
 
 ### Find me
 
